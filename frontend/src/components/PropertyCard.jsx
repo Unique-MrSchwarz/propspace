@@ -24,9 +24,9 @@ const PropertyCard = ({ property, onEdit, onDelete }) => {
   const primaryImage = imageUrls && imageUrls.length > 0 ? imageUrls[0] : '';
 
   const formatPrice = (amount) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('fr-CM', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'XAF',
       maximumFractionDigits: 0
     }).format(amount);
   };

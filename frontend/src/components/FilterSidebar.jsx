@@ -28,12 +28,12 @@ const FilterSidebar = ({ filters, onChange, onApply, onReset }) => {
           type="text"
           value={filters.city}
           onChange={(e) => onChange('city', e.target.value)}
-          placeholder="e.g. London"
+          placeholder="e.g. Buea"
         />
 
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem' }}>
           <InputField
-            label="Min Price ($)"
+            label="Min Price (FCFA)"
             name="minPrice"
             type="number"
             value={filters.minPrice}
@@ -41,7 +41,7 @@ const FilterSidebar = ({ filters, onChange, onApply, onReset }) => {
             placeholder="0"
           />
           <InputField
-            label="Max Price ($)"
+            label="Max Price (FCFA)"
             name="maxPrice"
             type="number"
             value={filters.maxPrice}

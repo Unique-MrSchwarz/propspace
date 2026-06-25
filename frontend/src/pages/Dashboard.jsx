@@ -20,8 +20,8 @@ const Dashboard = () => {
     title: '',
     description: '',
     price: '',
-    city: '',
-    country: '',
+    city: 'Buea',
+    country: 'Cameroon',
     propertyType: 'Apartment',
     imageUrls: ''
   });
@@ -55,8 +55,8 @@ const Dashboard = () => {
       title: '',
       description: '',
       price: '',
-      city: '',
-      country: '',
+      city: 'Buea',
+      country: 'Cameroon',
       propertyType: 'Apartment',
       imageUrls: ''
     });
@@ -256,12 +256,12 @@ const Dashboard = () => {
 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                   <InputField
-                    label="Price ($)"
+                    label="Price (FCFA)"
                     name="price"
                     type="number"
                     value={formData.price}
                     onChange={handleFormChange}
-                    placeholder="e.g. 2400"
+                    placeholder="e.g. 500000"
                     error={formErrors.price}
                     required
                   />
@@ -289,7 +289,7 @@ const Dashboard = () => {
                     type="text"
                     value={formData.city}
                     onChange={handleFormChange}
-                    placeholder="e.g. New York"
+                    placeholder="e.g. Buea"
                     error={formErrors.city}
                     required
                   />
@@ -300,7 +300,7 @@ const Dashboard = () => {
                     type="text"
                     value={formData.country}
                     onChange={handleFormChange}
-                    placeholder="e.g. United States"
+                    placeholder="e.g. Cameroon"
                     error={formErrors.country}
                     required
                   />

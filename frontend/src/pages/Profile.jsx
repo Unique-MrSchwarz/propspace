@@ -166,7 +166,7 @@ const Profile = () => {
               type="text"
               value={profileData.phone}
               onChange={handleProfileChange}
-              placeholder="e.g. +1 555-0199"
+              placeholder="e.g. +237 6XX XXX XXX"
               error={profileErrors.phone}
             />
 

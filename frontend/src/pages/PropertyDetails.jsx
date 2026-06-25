@@ -27,9 +27,9 @@ const PropertyDetails = () => {
   }, [id]);
 
   const formatPrice = (amount) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('fr-CM', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'XAF',
       maximumFractionDigits: 0
     }).format(amount);
   };
